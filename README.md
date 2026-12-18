@@ -54,7 +54,7 @@ Tenho facilidade em **identificar e corrigir erros**, propor **soluções criati
 Estou sempre me aprimorando por meio de **cursos e projetos pessoais**, buscando entregar soluções **robustas, escaláveis e com excelente experiência de uso**.
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=git,css,express,github,html,js,mysql,nextjs,nodejs,postman,react,sqlite,styledcomponents,tailwind,ts,ubuntu,vite" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,tailwind,styledcomponents,nodejs,express,html,css,mysql,sqlite,postman,git,ubuntu" />
 </p>
   
   ##
