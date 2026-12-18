@@ -12,11 +12,11 @@ Acredito que desenvolver software vai além de escrever código: é entender pro
 
 # 🌐 Conheça meu trabalho
 
-\<p align="center">   \<a href="[https://rafadev01.com.br/](https://rafadev01.com.br/)" target="\_blank">     \<img src="[https://img.shields.io/badge/🚀\_ACESSE_MEU_PORTFÓLIO-rafadev01.com.br-0A66C2?style=for-the-badge&labelColor=111827](https://img.shields.io/badge/🚀_ACESSE_MEU_PORTFÓLIO-rafadev01.com.br-0A66C2?style=for-the-badge\&labelColor=111827)" alt="Acesse meu portfólio">   \</a> \</p>
+<p align="center">   <a href="https://rafadev01.com.br/" target="_blank">     <img src="https://img.shields.io/badge/🚀_ACESSE_MEU_PORTFÓLIO-rafadev01.com.br-0A66C2?style=for-the-badge&labelColor=111827" alt="Acesse meu portfólio">   </a> </p>
 
-\<p align="center">   \<b>Projetos reais, aplicações web e experiências práticas de desenvolvimento.\</b>   \<br>   No meu portfólio você encontra projetos publicados, estudos de caso e aplicações desenvolvidas ao longo da minha trajetória. \</p>
+<p align="center">   <b>Projetos reais, aplicações web e experiências práticas de desenvolvimento.</b>   <br>   No meu portfólio você encontra projetos publicados, estudos de caso e aplicações desenvolvidas ao longo da minha trajetória. </p>
 
-\<p align="center">   \<a href="[https://rafadev01.com.br/](https://rafadev01.com.br/)">     \<img src="[https://img.shields.io/badge/VER_PROJETOS-111827?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/VER_PROJETOS-111827?style=for-the-badge\&logo=googlechrome\&logoColor=white)">   \</a> \</p>
+<p align="center">   <a href="https://rafadev01.com.br/">     <img src="https://img.shields.io/badge/VER_PROJETOS-111827?style=for-the-badge&logo=googlechrome&logoColor=white">   </a> </p>
 
 ---
 
