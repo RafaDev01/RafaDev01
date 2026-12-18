@@ -112,28 +112,28 @@ Tenho interesse em arquitetura de software, desenvolvimento de aplicações web,
 
 Estou aberto a oportunidades profissionais, networking e novos projetos.
 
-\<p align="center">
-&#x20; \<a href="[https://rafadev01.com.br/](https://rafadev01.com.br/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFÓLIO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFÓLIO-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/rafael-do-nascimento-santos-554178218/](https://www.linkedin.com/in/rafael-do-nascimento-santos-554178218/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)">
-&#x20; \</a>
-&#x20; \<a href="mailto\:rafadev01br\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://rafadev01.com.br/">
+    <img src="https://img.shields.io/badge/PORTFÓLIO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/rafael-do-nascimento-santos-554178218/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:rafadev01br@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,tailwind,styledcomponents,nodejs,express,html,css,mysql,sqlite,postman,git,ubuntu,claude](https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,tailwind,styledcomponents,nodejs,express,html,css,mysql,sqlite,postman,git,ubuntu,claude)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,js,tailwind,styledcomponents,nodejs,express,html,css,mysql,sqlite,postman,git,ubuntu,claude" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://rafadev01.com.br/](https://rafadev01.com.br/)">
-&#x20;   \<b>Conheça meu trabalho: rafadev01.com.br\</b>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://rafadev01.com.br/">
+    <b>Conheça meu trabalho: rafadev01.com.br</b>
+  </a>
+</p>
