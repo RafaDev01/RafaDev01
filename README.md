@@ -1,10 +1,10 @@
 # Olá, eu sou o Rafael Nascimento 👋
 
-**Desenvolvedor Full Stack** em São Paulo · React, Next.js, Node.js e MySQL
+**Desenvolvedor Full Stack autônomo** em São Paulo · React, Next.js, Node.js e MySQL
 
-Crio sites e aplicações web do layout ao banco de dados, com projetos no ar para clientes reais. Como analista de suporte técnico, também implanto e testo sistemas em clientes, então conheço de perto o que acontece com o software depois da entrega.
+Crio sites e aplicações web do layout ao banco de dados, com projetos no ar para clientes reais. Também trabalho com suporte técnico, implantando e testando sistemas em clientes, então conheço de perto o que acontece com o software depois da entrega.
 
-**Aberto a oportunidades como desenvolvedor.**
+**🚀 Disponível para projetos.**
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rafadev01.com.br/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rafael-do-nascimento-santos-554178218/)
@@ -38,15 +38,17 @@ Veja todos os projetos em [rafadev01.com.br](https://rafadev01.com.br/).
 
 ## Experiência
 
+**Desenvolvedor Full Stack autônomo** · [O Seu Profissional](https://oseuprofissional.com.br/)
+
+- Desenvolvo sites e landing pages para clientes de todo o Brasil, com atendimento online
+- Tenho no ar os sites da Gestão Inteligente, da Mãe Pipa Artes e Arteterapia e da [Segurança Murillo](https://murillo-seguranca.oseuprofissional.com.br/)
+- Fundei o O Seu Profissional, serviço de criação de sites para autônomos e prestadores de serviços
+
 **Analista de Suporte Técnico** · desde março de 2024
 
 - Implanto sistemas em clientes, incluindo aplicações Android, Raspberry Pi, redes e impressoras
 - Testo software, identifico falhas e resolvo problemas técnicos
 - Treino usuários e participo de reuniões técnicas
-
-**Fundador do [O Seu Profissional](https://oseuprofissional.com.br/)**
-
-- Crio sites para autônomos e prestadores de serviços
 
 ## Formação
 
