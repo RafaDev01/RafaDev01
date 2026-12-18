@@ -55,7 +55,7 @@ Estou sempre me aprimorando por meio de **cursos e projetos pessoais**, buscando
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,kubernetes,docker,c,vim" />
+    <img src="https://skillicons.dev/icons?i=git,css,express,github,html,js,mysql,nextjs,nodejs,postman,react,sqlite,styledcomponents,tailwind,ts,ubuntu,vite" />
   </a>
 </p>
   
